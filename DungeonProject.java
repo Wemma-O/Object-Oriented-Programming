@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class DungeonArena {
+public class DungeonProject {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         final int MAX_POTIONS = 3; 
